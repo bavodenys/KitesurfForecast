@@ -1,4 +1,4 @@
-name: Send Telegram Message
+name: Send Kitesurf Forecast
 
 on:
   workflow_dispatch:
